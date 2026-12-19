@@ -85,7 +85,7 @@ body {
   position: relative;
   display: flex;
   align-items: center;
-  background: url('./images/hero.webp.webp') center center / cover no-repeat;
+  background: url('./images/hero.webp') center center / cover no-repeat;
   background-position: center;
   background-size: cover;
   color: white;
@@ -358,7 +358,7 @@ h2 {
 
 .quote-section {
   min-height: 510px;
-  background: url('./images/rankala.webp.webp') center center / cover no-repeat;
+  background: url('./images/rankala.webp') center center / cover no-repeat;
   background-position: center;
   background-size: cover;
   position: relative;
